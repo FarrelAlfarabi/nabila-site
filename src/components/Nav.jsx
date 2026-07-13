@@ -22,7 +22,7 @@ export default function Nav() {
     <header className={`sticky top-0 z-50 transition-colors duration-300 ${scrolled ? 'bg-cream/95 backdrop-blur-md shadow-sm' : 'bg-cream'}`}>
       <nav className="max-w-6xl mx-auto flex items-center justify-between px-6 md:px-10 h-20">
         <a href="#top" className="font-display text-xl font-semibold text-ink focus-ring rounded">
-          Nabila.
+          Nabila Nur Fitri Amalina Siregar
         </a>
         <div className="hidden md:flex items-center gap-8 font-body text-sm font-medium text-ink">
           {links.map((l) => (

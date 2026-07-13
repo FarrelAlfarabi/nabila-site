@@ -21,9 +21,6 @@ export default function Highlights() {
               <h3 className="font-display text-xl font-semibold text-ink mt-4">{h.title}</h3>
               <p className="font-body text-sm text-ink/70 mt-2 leading-relaxed">{h.detail}</p>
             </div>
-            <span className="inline-flex items-center gap-1 font-body text-sm font-semibold text-ink mt-6">
-              See details <ArrowUpRight size={16} />
-            </span>
           </div>
         ))}
       </div>
