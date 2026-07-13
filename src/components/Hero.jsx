@@ -27,7 +27,7 @@ export default function Hero() {
               Get In Touch <ArrowRight size={16} />
             </a>
             <a
-              href="/Nabila-Siregar-CV.pdf"
+              href="/Nabila Siregar CV.pdf"
               download
               className="inline-flex items-center gap-2 border-2 border-ink text-ink font-body text-sm font-semibold px-6 py-3.5 rounded-full hover:bg-ink hover:text-cream transition-colors focus-ring"
             >

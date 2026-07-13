@@ -11,18 +11,14 @@ export default function ArchFrame() {
         aria-hidden="true"
       />
       <div
-        className="absolute inset-0 bg-coral/40 rotate-3 flex items-end justify-center overflow-hidden"
+        className="absolute inset-0 rotate-3 flex items-end justify-center overflow-hidden"
         style={{ borderRadius: '999px 999px 32px 32px' }}
       >
-        <div className="w-full h-full flex items-center justify-center text-center px-8 -rotate-3">
-          <span className="font-body text-xs text-ink/60 leading-relaxed">
-            Portrait goes here
-            <br />
-            drop an image at
-            <br />
-            <code className="font-mono">/public/profile.jpg</code>
-          </span>
-        </div>
+        <img
+          src="/profile.jpg"
+          alt="Nabila Nur Fitri Amalina Siregar"
+          className="w-full h-full object-cover -rotate-3"
+        />
       </div>
       <div className="absolute -bottom-3 -right-3 w-16 h-16 bg-gold rounded-full flex items-center justify-center border-4 border-cream shadow-sm">
         <Sparkle size={22} className="text-ink" fill="currentColor" />
